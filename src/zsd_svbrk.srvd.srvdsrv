@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition'
+define service ZSD_SVBRK {
+  expose ZI_SVBRK as VBRK;
+}

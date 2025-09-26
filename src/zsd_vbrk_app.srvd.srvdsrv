@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service definition'
+define service ZSD_VBRK_APP {
+  expose ZC_VBPK_APP as vbprapp;
+}

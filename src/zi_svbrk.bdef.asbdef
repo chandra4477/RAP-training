@@ -1,0 +1,22 @@
+managed implementation in class zbp_i_svbrk unique;
+strict ( 2 );
+
+define behavior for ZI_SVBRK //alias <alias_name>
+with unmanaged save
+//persistent table zsvbrk
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  validation checkpayer on save {create;update; field payer; }
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Documentnumber;
+  mapping for ZSVBRK corresponding {
+        DocumentNumber = vbeln;
+        BillingDate = fkdat;
+        Currency = waerk;
+        Amount = netwr;
+        Payer = kunrg; }
+}

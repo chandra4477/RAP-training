@@ -1,0 +1,4 @@
+@EndUserText.label: 'Projection'
+define service ZP_VBRK_APP {
+  expose ZP_VBRK_APP;
+}

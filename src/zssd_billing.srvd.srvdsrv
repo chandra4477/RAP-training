@@ -1,0 +1,5 @@
+@EndUserText.label: 'SD for billing document'
+define service ZSSD_Billing {
+  expose ZC_Billing_document1 as header;
+  expose ZC_billing_CHild1    as child;
+}

@@ -1,0 +1,25 @@
+managed implementation in class zbp_c_vbpk_app unique;
+strict ( 2 );
+
+define behavior for ZC_VBPK_APP //alias <alias_name>
+with unmanaged save
+//persistent table zvbrk
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) DocumentNumber;
+  mapping for zvbrk corresponding {
+        DocumentNumber = vbeln;
+        BillingDate = fkdat;
+        Currency = waerk;
+        NetValue = netwr;
+        Payer = kunrg;
+
+
+
+  }
+}
